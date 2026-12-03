@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0008-string-to-integer-atoi](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0008-string-to-integer-atoi) |
 | [0014-longest-common-prefix](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0014-longest-common-prefix) |
 | [0076-minimum-window-substring](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0139-word-break) |
