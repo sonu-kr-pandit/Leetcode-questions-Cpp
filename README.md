@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1470-shuffle-the-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1528-shuffle-string) |
+| [1567-maximum-length-of-subarray-with-positive-product](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1672-richest-customer-wealth) |
 | [1748-sum-of-unique-elements](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1748-sum-of-unique-elements) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1137-n-th-tribonacci-number) |
 | [1191-k-concatenation-maximum-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1191-k-concatenation-maximum-sum) |
+| [1567-maximum-length-of-subarray-with-positive-product](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 ## Trie
 |  |
 | ------- |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [1567-maximum-length-of-subarray-with-positive-product](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [2706-buy-two-chocolates](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2706-buy-two-chocolates) |
 ## Queue
 |  |
