@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0142-linked-list-cycle-ii) |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
 | [0387-first-unique-character-in-a-string](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0424-longest-repeating-character-replacement) |
 | [0648-replace-words](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0648-replace-words) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0014-longest-common-prefix) |
 | [0076-minimum-window-substring](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0139-word-break) |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
 | [0387-first-unique-character-in-a-string](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0424-longest-repeating-character-replacement) |
 | [0648-replace-words](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0648-replace-words) |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
 | [0287-find-the-duplicate-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0287-find-the-duplicate-number) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Linked List
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0076-minimum-window-substring) |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0643-maximum-average-subarray-i) |
@@ -322,4 +326,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
+## Rolling Hash
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
+## Hash Function
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
+## Z Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
 <!---LeetCode Topics End-->
