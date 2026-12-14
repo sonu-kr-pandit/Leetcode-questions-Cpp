@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2321-maximum-score-of-spliced-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2321-maximum-score-of-spliced-array) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2428-maximum-sum-of-an-hourglass) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2574-left-and-right-sum-differences) |
 | [2706-buy-two-chocolates](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2706-buy-two-chocolates) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1748-sum-of-unique-elements](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
 ## String
 |  |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2090-k-radius-subarray-averages](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2090-k-radius-subarray-averages) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
