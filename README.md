@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2090-k-radius-subarray-averages](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2090-k-radius-subarray-averages) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2321-maximum-score-of-spliced-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2321-maximum-score-of-spliced-array) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2090-k-radius-subarray-averages](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2090-k-radius-subarray-averages) |
+| [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Floyd's Cycle Finding Algorithm
