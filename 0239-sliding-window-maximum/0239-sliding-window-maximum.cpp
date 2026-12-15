@@ -2,21 +2,23 @@ class Solution {
 public:
     vector<int> maxSlidingWindow(vector<int>& nums, int k) {
         int n = nums.size();
-        vector<int> ans ;
-        // sort(nums.begin() , nums.end());
-        int maxNum = INT_MIN;
+        vector<int> ans;
+        priority_queue<pair<int, int>> pq;
 
-        for(int i = 0 ; i<k ; i++){
-            maxNum = max(maxNum , nums[i]);
+        for (int i = 0; i < k; i++) {;
+            pq.push({nums[i], i});
         }
-        ans.push_back(maxNum);
+        ans.push_back(pq.top().first);
 
-        for(int i = k ; i< n ; i++){
-            maxNum = max(maxNum , nums[i]);
-             ans.push_back(maxNum);
+        for (int i = k; i < n; i++) {
+            while (!pq.empty() && pq.top().second <= (i - k)) {
+                pq.pop();
+            }
+            pq.push({nums[i], i});
+
+            ans.push_back(pq.top().first);
         }
 
         return ans;
-        
     }
 };
