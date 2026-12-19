@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2574-left-and-right-sum-differences) |
 | [2706-buy-two-chocolates](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2706-buy-two-chocolates) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2855-minimum-right-shifts-to-sort-the-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2855-minimum-right-shifts-to-sort-the-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Matrix
 |  |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2706-buy-two-chocolates](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2706-buy-two-chocolates) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Two Pointers
 |  |
@@ -358,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
