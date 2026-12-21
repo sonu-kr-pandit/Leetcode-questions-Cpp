@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2855-minimum-right-shifts-to-sort-the-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2855-minimum-right-shifts-to-sort-the-array) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
 ## String
 |  |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
+| [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
