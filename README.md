@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0977-squares-of-a-sorted-array) |
 | [0978-longest-turbulent-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0978-longest-turbulent-subarray) |
+| [1004-max-consecutive-ones-iii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1004-max-consecutive-ones-iii) |
 | [1052-grumpy-bookstore-owner](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1052-grumpy-bookstore-owner) |
 | [1191-k-concatenation-maximum-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1191-k-concatenation-maximum-sum) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0287-find-the-duplicate-number) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1208-get-equal-substrings-within-budget) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0209-minimum-size-subarray-sum) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1208-get-equal-substrings-within-budget) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -361,6 +364,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0904-fruit-into-baskets](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0904-fruit-into-baskets) |
 | [0978-longest-turbulent-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0978-longest-turbulent-subarray) |
+| [1004-max-consecutive-ones-iii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1004-max-consecutive-ones-iii) |
 | [1052-grumpy-bookstore-owner](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1052-grumpy-bookstore-owner) |
 | [1208-get-equal-substrings-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1208-get-equal-substrings-within-budget) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
