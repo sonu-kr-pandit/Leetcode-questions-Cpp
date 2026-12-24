@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2321-maximum-score-of-spliced-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2321-maximum-score-of-spliced-array) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2401-longest-nice-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2401-longest-nice-subarray) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2574-left-and-right-sum-differences) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0187-repeated-dna-sequences) |
 | [0287-find-the-duplicate-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0287-find-the-duplicate-number) |
+| [2401-longest-nice-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2401-longest-nice-subarray) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 ## Linked List
 |  |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2134-minimum-swaps-to-group-all-1s-together-ii) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2401-longest-nice-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2401-longest-nice-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2730-find-the-longest-semi-repetitive-substring](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2730-find-the-longest-semi-repetitive-substring) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
