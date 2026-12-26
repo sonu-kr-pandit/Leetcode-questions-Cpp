@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2574-left-and-right-sum-differences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2574-left-and-right-sum-differences) |
 | [2706-buy-two-chocolates](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2706-buy-two-chocolates) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [2855-minimum-right-shifts-to-sort-the-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2855-minimum-right-shifts-to-sort-the-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2516-take-k-of-each-character-from-left-and-right) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
 ## String
@@ -387,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2730-find-the-longest-semi-repetitive-substring](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2730-find-the-longest-semi-repetitive-substring) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
+| [2799-count-complete-subarrays-in-an-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2799-count-complete-subarrays-in-an-array) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Floyd's Cycle Finding Algorithm
 |  |
