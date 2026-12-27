@@ -4,11 +4,12 @@ public:
         int n = s.size();
         int cnt = 0;
 
+        unordered_map<char, int> mp;
+
         for(int i = 0; i < n; i++) {
-            unordered_map<char, int> mp;
+            mp.clear();  // Important
 
             for(int j = i; j < n; j++) {
-
                 if(s[j] == 'a' || s[j] == 'e' ||
                    s[j] == 'i' || s[j] == 'o' ||
                    s[j] == 'u') {
