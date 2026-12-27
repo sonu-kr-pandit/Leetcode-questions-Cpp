@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2401-longest-nice-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2401-longest-nice-subarray) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2428-maximum-sum-of-an-hourglass) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2574-left-and-right-sum-differences](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2574-left-and-right-sum-differences) |
 | [2706-buy-two-chocolates](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2706-buy-two-chocolates) |
@@ -260,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1425-constrained-subsequence-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1425-constrained-subsequence-sum) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2444-count-subarrays-with-fixed-bounds) |
 ## Counting
 |  |
 | ------- |
@@ -416,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2401-longest-nice-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2401-longest-nice-subarray) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2444-count-subarrays-with-fixed-bounds) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2516-take-k-of-each-character-from-left-and-right) |
 | [2730-find-the-longest-semi-repetitive-substring](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2730-find-the-longest-semi-repetitive-substring) |
@@ -488,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1425-constrained-subsequence-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1425-constrained-subsequence-sum) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2444-count-subarrays-with-fixed-bounds](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2444-count-subarrays-with-fixed-bounds) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
