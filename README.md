@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0713-subarray-product-less-than-k) |
 | [0733-flood-fill](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0746-min-cost-climbing-stairs) |
+| [0812-largest-triangle-area](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0812-largest-triangle-area) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0904-fruit-into-baskets](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0930-binary-subarrays-with-sum) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0002-add-two-numbers) |
 | [0509-fibonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0509-fibonacci-number) |
+| [0812-largest-triangle-area](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0812-largest-triangle-area) |
 | [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1137-n-th-tribonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1248-count-number-of-nice-subarrays) |
@@ -528,7 +530,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0812-largest-triangle-area](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0812-largest-triangle-area) |
 | [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1266-minimum-time-visiting-all-points](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1266-minimum-time-visiting-all-points) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
