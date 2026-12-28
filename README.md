@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0002-add-two-numbers) |
+| [0258-add-digits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0509-fibonacci-number) |
 | [0812-largest-triangle-area](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0812-largest-triangle-area) |
 | [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
@@ -328,11 +329,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2413-smallest-even-multiple) |
 ## Prefix Sum
 |  |
