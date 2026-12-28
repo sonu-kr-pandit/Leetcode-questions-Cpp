@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0978-longest-turbulent-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0978-longest-turbulent-subarray) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1004-max-consecutive-ones-iii) |
+| [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1052-grumpy-bookstore-owner](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1052-grumpy-bookstore-owner) |
 | [1191-k-concatenation-maximum-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1191-k-concatenation-maximum-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1248-count-number-of-nice-subarrays) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0733-flood-fill) |
+| [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1672-richest-customer-wealth](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1672-richest-customer-wealth) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0002-add-two-numbers) |
 | [0509-fibonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0509-fibonacci-number) |
+| [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1137-n-th-tribonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1248-count-number-of-nice-subarrays) |
 | [1266-minimum-time-visiting-all-points](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1266-minimum-time-visiting-all-points) |
@@ -355,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0220-contains-duplicate-iii](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0220-contains-duplicate-iii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0977-squares-of-a-sorted-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0977-squares-of-a-sorted-array) |
+| [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2706-buy-two-chocolates](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2706-buy-two-chocolates) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
@@ -523,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [1030-matrix-cells-in-distance-order](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1030-matrix-cells-in-distance-order) |
 | [1266-minimum-time-visiting-all-points](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1266-minimum-time-visiting-all-points) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 <!---LeetCode Topics End-->
