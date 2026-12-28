@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1052-grumpy-bookstore-owner](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1052-grumpy-bookstore-owner) |
 | [1191-k-concatenation-maximum-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1191-k-concatenation-maximum-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1248-count-number-of-nice-subarrays) |
+| [1266-minimum-time-visiting-all-points](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1266-minimum-time-visiting-all-points) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1425-constrained-subsequence-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1425-constrained-subsequence-sum) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1248-count-number-of-nice-subarrays) |
+| [1266-minimum-time-visiting-all-points](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1266-minimum-time-visiting-all-points) |
 | [1512-number-of-good-pairs](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2413-smallest-even-multiple) |
@@ -516,4 +518,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0480-sliding-window-median](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0480-sliding-window-median) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
