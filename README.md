@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2855-minimum-right-shifts-to-sort-the-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2855-minimum-right-shifts-to-sort-the-array) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3964-minimum-lights-to-illuminate-a-road) |
