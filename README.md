@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1567-maximum-length-of-subarray-with-positive-product](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1567-maximum-length-of-subarray-with-positive-product) |
 | [2321-maximum-score-of-spliced-array](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2321-maximum-score-of-spliced-array) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Trie
 |  |
 | ------- |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0797-all-paths-from-source-to-target) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/1971-find-if-path-exists-in-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Greedy
 |  |
 | ------- |
@@ -300,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0207-course-schedule) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -388,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0287-find-the-duplicate-number) |
 | [2401-longest-nice-subarray](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2401-longest-nice-subarray) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/2859-sum-of-values-at-indices-with-k-set-bits) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Linked List
 |  |
 | ------- |
@@ -542,4 +547,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0812-largest-triangle-area](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0812-largest-triangle-area) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
