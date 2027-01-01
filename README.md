@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0713-subarray-product-less-than-k) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
@@ -556,4 +557,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sonu-kr-pandit/Leetcode-questions-Cpp/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
